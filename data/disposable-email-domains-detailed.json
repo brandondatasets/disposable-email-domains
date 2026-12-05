@@ -1,0 +1,4388 @@
+[
+  {
+    "domain": "0-mail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail / 0-Mail"
+  },
+  {
+    "domain": "0815.ru",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "0815 Disposable"
+  },
+  {
+    "domain": "0clickemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "0ClickEmail"
+  },
+  {
+    "domain": "0wnd.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "0wnd"
+  },
+  {
+    "domain": "0wnd.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "0wnd"
+  },
+  {
+    "domain": "10mail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10Mail"
+  },
+  {
+    "domain": "10minut.com.pl",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10Minut"
+  },
+  {
+    "domain": "10minutemail.be",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.cf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.co.uk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.co.za",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.ga",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.gq",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.ml",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.nl",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.pl",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.pro",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemail.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mail"
+  },
+  {
+    "domain": "10minutemailbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minute Mailbox"
+  },
+  {
+    "domain": "10minutenemail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minuten Email"
+  },
+  {
+    "domain": "10minutesmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minutes Mail"
+  },
+  {
+    "domain": "10minutesmail.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10 Minutes Mail"
+  },
+  {
+    "domain": "10minutmail.pl",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "10MinutMail"
+  },
+  {
+    "domain": "123-m.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "123-M"
+  },
+  {
+    "domain": "12houremail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "12 Hour Email"
+  },
+  {
+    "domain": "12minutemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "12 Minute Mail"
+  },
+  {
+    "domain": "12minutemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "12 Minute Mail"
+  },
+  {
+    "domain": "1ce.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "1ce"
+  },
+  {
+    "domain": "1chuan.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "1chuan"
+  },
+  {
+    "domain": "1fsdfdsfsdf.tk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Freenom Disposable"
+  },
+  {
+    "domain": "1mail.ml",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "1Mail"
+  },
+  {
+    "domain": "1pad.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "1Pad"
+  },
+  {
+    "domain": "1usemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "1UseMail"
+  },
+  {
+    "domain": "20email.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "20Email"
+  },
+  {
+    "domain": "20email.it",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "20Email"
+  },
+  {
+    "domain": "20mail.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "20Mail"
+  },
+  {
+    "domain": "20mail.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "20Mail"
+  },
+  {
+    "domain": "20mail.it",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "20Mail"
+  },
+  {
+    "domain": "20minutemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "20 Minute Mail"
+  },
+  {
+    "domain": "20minutemail.it",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "20 Minute Mail"
+  },
+  {
+    "domain": "2prong.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "2Prong"
+  },
+  {
+    "domain": "30minutemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "30 Minute Mail"
+  },
+  {
+    "domain": "33mail.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "33Mail"
+  },
+  {
+    "domain": "3d-painting.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Temp Mail"
+  },
+  {
+    "domain": "4warding.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "4warding"
+  },
+  {
+    "domain": "4warding.net",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "4warding"
+  },
+  {
+    "domain": "4warding.org",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "4warding"
+  },
+  {
+    "domain": "60minutemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "60 Minute Mail"
+  },
+  {
+    "domain": "675hosting.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "675Hosting"
+  },
+  {
+    "domain": "675hosting.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "675Hosting"
+  },
+  {
+    "domain": "675hosting.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "675Hosting"
+  },
+  {
+    "domain": "6url.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "6url"
+  },
+  {
+    "domain": "75hosting.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "75Hosting"
+  },
+  {
+    "domain": "75hosting.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "75Hosting"
+  },
+  {
+    "domain": "75hosting.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "75Hosting"
+  },
+  {
+    "domain": "7tags.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "7Tags"
+  },
+  {
+    "domain": "9ox.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "9ox"
+  },
+  {
+    "domain": "a-bc.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "A-BC"
+  },
+  {
+    "domain": "abyssmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AbyssMail"
+  },
+  {
+    "domain": "ac20mail.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AC20Mail"
+  },
+  {
+    "domain": "acentri.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Acentri"
+  },
+  {
+    "domain": "advantimo.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Advantimo"
+  },
+  {
+    "domain": "afrobacon.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Afrobacon"
+  },
+  {
+    "domain": "ag.us.to",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Afraid.org Subdomain"
+  },
+  {
+    "domain": "agedmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AgedMail"
+  },
+  {
+    "domain": "ahk.jp",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AHK"
+  },
+  {
+    "domain": "ajaxapp.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AjaxApp"
+  },
+  {
+    "domain": "alivance.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Alivance"
+  },
+  {
+    "domain": "amail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AMail"
+  },
+  {
+    "domain": "amail4.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AMail4"
+  },
+  {
+    "domain": "amilegit.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AmILegit"
+  },
+  {
+    "domain": "amiri.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Amiri"
+  },
+  {
+    "domain": "amiriindustries.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Amiri Industries"
+  },
+  {
+    "domain": "anonbox.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AnonBox"
+  },
+  {
+    "domain": "anonymbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AnonymBox"
+  },
+  {
+    "domain": "antichef.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Spamgourmet"
+  },
+  {
+    "domain": "antichef.net",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Spamgourmet"
+  },
+  {
+    "domain": "antispam.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "AntiSpam"
+  },
+  {
+    "domain": "binkmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "bio-muesli.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Bio-Muesli"
+  },
+  {
+    "domain": "bobmail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BobMail"
+  },
+  {
+    "domain": "bodhi.lawlita.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Lawlita"
+  },
+  {
+    "domain": "bofthew.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BofTheW"
+  },
+  {
+    "domain": "brefmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BrefMail"
+  },
+  {
+    "domain": "brennendesreich.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BrennendesReich"
+  },
+  {
+    "domain": "broadbandninja.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BroadbandNinja"
+  },
+  {
+    "domain": "bsnow.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BSNow"
+  },
+  {
+    "domain": "bugmenot.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BugMeNot"
+  },
+  {
+    "domain": "bumpymail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BumpyMail"
+  },
+  {
+    "domain": "bund.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Bund"
+  },
+  {
+    "domain": "burnthespam.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BurnTheSpam"
+  },
+  {
+    "domain": "burstmail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BurstMail"
+  },
+  {
+    "domain": "buyusedlibrarybooks.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "byom.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "BYOM"
+  },
+  {
+    "domain": "c2.hu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "C2"
+  },
+  {
+    "domain": "cachedot.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CacheDot"
+  },
+  {
+    "domain": "casualdx.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CasualDX"
+  },
+  {
+    "domain": "cek.pm",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Cek.pm"
+  },
+  {
+    "domain": "cellurl.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CellURL"
+  },
+  {
+    "domain": "centermail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CenterMail"
+  },
+  {
+    "domain": "centermail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CenterMail"
+  },
+  {
+    "domain": "chammy.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Chammy"
+  },
+  {
+    "domain": "cheatmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CheatMail"
+  },
+  {
+    "domain": "chogmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ChogMail"
+  },
+  {
+    "domain": "choicemail1.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ChoiceMail1"
+  },
+  {
+    "domain": "clixser.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Clixser"
+  },
+  {
+    "domain": "cmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CMail"
+  },
+  {
+    "domain": "cmail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CMail"
+  },
+  {
+    "domain": "coldemail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ColdEmail"
+  },
+  {
+    "domain": "cool.fr.nf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "correo.blogos.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Blogos"
+  },
+  {
+    "domain": "cosmorph.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Cosmorph"
+  },
+  {
+    "domain": "courriel.fr.nf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "courrieltemporaire.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Courriel Temporaire"
+  },
+  {
+    "domain": "crapmail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CrapMail"
+  },
+  {
+    "domain": "crazymailing.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CrazyMailing"
+  },
+  {
+    "domain": "cubiclink.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CubicLink"
+  },
+  {
+    "domain": "curryworld.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "CurryWorld"
+  },
+  {
+    "domain": "cust.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Cust.in"
+  },
+  {
+    "domain": "cuvox.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "dacoolest.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DaCoolest"
+  },
+  {
+    "domain": "dandikmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DandikMail"
+  },
+  {
+    "domain": "dayrep.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "dcemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DCEmail"
+  },
+  {
+    "domain": "deadaddress.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeadAddress"
+  },
+  {
+    "domain": "deadfake.cf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeadFake"
+  },
+  {
+    "domain": "deadfake.ga",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeadFake"
+  },
+  {
+    "domain": "deadfake.ml",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeadFake"
+  },
+  {
+    "domain": "deadfake.tk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeadFake"
+  },
+  {
+    "domain": "deadspam.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeadSpam"
+  },
+  {
+    "domain": "despam.it",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeSpam"
+  },
+  {
+    "domain": "despammed.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DeSpammed"
+  },
+  {
+    "domain": "devnullmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DevNullMail"
+  },
+  {
+    "domain": "dfgh.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DFGH"
+  },
+  {
+    "domain": "digitalsanctuary.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Digital Sanctuary"
+  },
+  {
+    "domain": "dingbone.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DingBone"
+  },
+  {
+    "domain": "discard.email",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Discard.email"
+  },
+  {
+    "domain": "discardmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DiscardMail"
+  },
+  {
+    "domain": "discardmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DiscardMail"
+  },
+  {
+    "domain": "disposable.cf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "disposable.ga",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "disposable.ml",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "disposableaddress.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DisposableAddress"
+  },
+  {
+    "domain": "disposableemailaddresses.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DisposableEmailAddresses"
+  },
+  {
+    "domain": "disposableinbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DisposableInbox"
+  },
+  {
+    "domain": "dispose.it",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Dispose.it"
+  },
+  {
+    "domain": "disposeamail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DisposeAMail"
+  },
+  {
+    "domain": "disposemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DisposeMail"
+  },
+  {
+    "domain": "dispostable.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Dispostable"
+  },
+  {
+    "domain": "dm.w3internet.co.uk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "W3Internet"
+  },
+  {
+    "domain": "dodgeit.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DodgeIt"
+  },
+  {
+    "domain": "dodgit.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Dodgit"
+  },
+  {
+    "domain": "dodgit.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Dodgit"
+  },
+  {
+    "domain": "donemail.ru",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DoneMail"
+  },
+  {
+    "domain": "dontreg.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DontReg"
+  },
+  {
+    "domain": "dontsendmespam.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DontSendMeSpam"
+  },
+  {
+    "domain": "drdrb.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DrDrb"
+  },
+  {
+    "domain": "drdrb.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DrDrb"
+  },
+  {
+    "domain": "dropmail.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DropMail"
+  },
+  {
+    "domain": "duam.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Duam"
+  },
+  {
+    "domain": "dudmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DudMail"
+  },
+  {
+    "domain": "dump-email.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Dump-Email"
+  },
+  {
+    "domain": "dumpandjunk.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DumpAndJunk"
+  },
+  {
+    "domain": "dumpmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DumpMail"
+  },
+  {
+    "domain": "dumpyemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "DumpyEmail"
+  },
+  {
+    "domain": "e4ward.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "E4ward"
+  },
+  {
+    "domain": "easytrashmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EasyTrashMail"
+  },
+  {
+    "domain": "einrot.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "einrot.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "email-fake.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Email-Fake"
+  },
+  {
+    "domain": "email60.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Email60"
+  },
+  {
+    "domain": "emaildienst.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailDienst"
+  },
+  {
+    "domain": "emailgo.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailGo"
+  },
+  {
+    "domain": "emailias.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Emailias"
+  },
+  {
+    "domain": "emailigo.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Emailigo"
+  },
+  {
+    "domain": "emailinfive.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailInFive"
+  },
+  {
+    "domain": "emaillime.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailLime"
+  },
+  {
+    "domain": "emailmiser.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailMiser"
+  },
+  {
+    "domain": "emailondeck.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailOnDeck"
+  },
+  {
+    "domain": "emailsensei.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailSensei"
+  },
+  {
+    "domain": "emailtemporanea.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailTemporanea"
+  },
+  {
+    "domain": "emailtemporanea.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailTemporanea"
+  },
+  {
+    "domain": "emailtemporar.ro",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailTemporar"
+  },
+  {
+    "domain": "emailtemporario.com.br",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailTemporario"
+  },
+  {
+    "domain": "emailthe.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailThe"
+  },
+  {
+    "domain": "emailtmp.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailTmp"
+  },
+  {
+    "domain": "emailto.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailTo"
+  },
+  {
+    "domain": "emailwarden.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailWarden"
+  },
+  {
+    "domain": "emailx.at.hm",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailX"
+  },
+  {
+    "domain": "emailxfer.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EmailXfer"
+  },
+  {
+    "domain": "emz.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EMZ"
+  },
+  {
+    "domain": "enterto.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EnterTo"
+  },
+  {
+    "domain": "ephemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Ephemail"
+  },
+  {
+    "domain": "etranquil.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Etranquil"
+  },
+  {
+    "domain": "etranquil.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Etranquil"
+  },
+  {
+    "domain": "etranquil.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Etranquil"
+  },
+  {
+    "domain": "evopo.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Evopo"
+  },
+  {
+    "domain": "example.com",
+    "list_type": "blocklist",
+    "category": "reserved-test",
+    "provider": "RFC 2606 Reserved"
+  },
+  {
+    "domain": "example.net",
+    "list_type": "blocklist",
+    "category": "reserved-test",
+    "provider": "RFC 2606 Reserved"
+  },
+  {
+    "domain": "example.org",
+    "list_type": "blocklist",
+    "category": "reserved-test",
+    "provider": "RFC 2606 Reserved"
+  },
+  {
+    "domain": "explodemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ExplodeMail"
+  },
+  {
+    "domain": "express.net.ua",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Express"
+  },
+  {
+    "domain": "eyepaste.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "EyePaste"
+  },
+  {
+    "domain": "fakeinbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FakeInbox"
+  },
+  {
+    "domain": "fakeinformation.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FakeInformation"
+  },
+  {
+    "domain": "fakemail.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FakeMail"
+  },
+  {
+    "domain": "fakemailgenerator.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "fakemailz.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FakeMailz"
+  },
+  {
+    "domain": "fammix.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fammix"
+  },
+  {
+    "domain": "fansworldwide.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FansWorldwide"
+  },
+  {
+    "domain": "fantasymail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FantasyMail"
+  },
+  {
+    "domain": "fastacura.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastAcura"
+  },
+  {
+    "domain": "fastchevy.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastChevy"
+  },
+  {
+    "domain": "fastchrysler.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastChrysler"
+  },
+  {
+    "domain": "fastkawasaki.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastKawasaki"
+  },
+  {
+    "domain": "fastmazda.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastMazda"
+  },
+  {
+    "domain": "fastmitsubishi.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastMitsubishi"
+  },
+  {
+    "domain": "fastnissan.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastNissan"
+  },
+  {
+    "domain": "fastsubaru.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastSubaru"
+  },
+  {
+    "domain": "fastsuzuki.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastSuzuki"
+  },
+  {
+    "domain": "fasttoyota.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastToyota"
+  },
+  {
+    "domain": "fastyamaha.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FastYamaha"
+  },
+  {
+    "domain": "fightallspam.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FightAllSpam"
+  },
+  {
+    "domain": "filzmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FilzMail"
+  },
+  {
+    "domain": "fizmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FizMail"
+  },
+  {
+    "domain": "fleckens.hu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "fr33mail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fr33Mail"
+  },
+  {
+    "domain": "frapmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FrapMail"
+  },
+  {
+    "domain": "front14.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Front14"
+  },
+  {
+    "domain": "fuckingduh.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "fudgerub.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "FudgeRub"
+  },
+  {
+    "domain": "garliclife.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GarlicLife"
+  },
+  {
+    "domain": "gehensiemirnichtaufdensack.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "get1mail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Get1Mail"
+  },
+  {
+    "domain": "get2mail.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Get2Mail"
+  },
+  {
+    "domain": "getairmail.cf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetAirMail"
+  },
+  {
+    "domain": "getairmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetAirMail"
+  },
+  {
+    "domain": "getairmail.ga",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetAirMail"
+  },
+  {
+    "domain": "getairmail.gq",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetAirMail"
+  },
+  {
+    "domain": "getairmail.ml",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetAirMail"
+  },
+  {
+    "domain": "getairmail.tk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetAirMail"
+  },
+  {
+    "domain": "getmails.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetMails"
+  },
+  {
+    "domain": "getnada.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Nada"
+  },
+  {
+    "domain": "getonemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetOneMail"
+  },
+  {
+    "domain": "getonemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GetOneMail"
+  },
+  {
+    "domain": "ghosttexter.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GhostTexter"
+  },
+  {
+    "domain": "girlsundertheinfluence.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "gishpuppy.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "GishPuppy"
+  },
+  {
+    "domain": "gmial.com",
+    "list_type": "blocklist",
+    "category": "typo-trap",
+    "provider": "Typo Trap"
+  },
+  {
+    "domain": "goemailgo.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GoEmailGo"
+  },
+  {
+    "domain": "gorillaswithdirtyarmpits.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "gotmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GotMail"
+  },
+  {
+    "domain": "gotmail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GotMail"
+  },
+  {
+    "domain": "gotti.otherinbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OtherInbox"
+  },
+  {
+    "domain": "great-host.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Great-Host"
+  },
+  {
+    "domain": "greensloth.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GreenSloth"
+  },
+  {
+    "domain": "grr.la",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "gsrv.co.uk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "GSRV"
+  },
+  {
+    "domain": "guerillamail.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerillamail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerillamail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerillamail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerillamail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerillamail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerrillamail.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerrillamail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerrillamail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerrillamail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerrillamail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerrillamail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "guerrillamailblock.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "gustr.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "harakirimail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "HarakiriMail"
+  },
+  {
+    "domain": "hat-geld.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Hat-Geld"
+  },
+  {
+    "domain": "hatespam.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "HateSpam"
+  },
+  {
+    "domain": "herp.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Herp.in"
+  },
+  {
+    "domain": "hidemail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "HideMail"
+  },
+  {
+    "domain": "hidzz.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Hidzz"
+  },
+  {
+    "domain": "hmamail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "HMAMail"
+  },
+  {
+    "domain": "hopemail.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "HopeMail"
+  },
+  {
+    "domain": "hotpop.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "HotPop"
+  },
+  {
+    "domain": "hulapla.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Hulapla"
+  },
+  {
+    "domain": "ieatspam.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IEatSpam"
+  },
+  {
+    "domain": "ieatspam.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IEatSpam"
+  },
+  {
+    "domain": "ieh-mail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IEH-Mail"
+  },
+  {
+    "domain": "ihateyoualot.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IHateYouALot"
+  },
+  {
+    "domain": "iheartspam.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IHeartSpam"
+  },
+  {
+    "domain": "imails.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IMails"
+  },
+  {
+    "domain": "inbax.tk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Inbax"
+  },
+  {
+    "domain": "inbox.si",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Inbox.si"
+  },
+  {
+    "domain": "inboxalias.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "InboxAlias"
+  },
+  {
+    "domain": "inboxclean.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "InboxClean"
+  },
+  {
+    "domain": "inboxclean.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "InboxClean"
+  },
+  {
+    "domain": "incognitomail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IncognitoMail"
+  },
+  {
+    "domain": "incognitomail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IncognitoMail"
+  },
+  {
+    "domain": "incognitomail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IncognitoMail"
+  },
+  {
+    "domain": "insorg-mail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Insorg-Mail"
+  },
+  {
+    "domain": "instant-mail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Instant-Mail"
+  },
+  {
+    "domain": "ip6.li",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IP6"
+  },
+  {
+    "domain": "irish2me.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Irish2Me"
+  },
+  {
+    "domain": "iwi.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IWI"
+  },
+  {
+    "domain": "jetable.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Jetable"
+  },
+  {
+    "domain": "jetable.fr.nf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "jetable.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Jetable"
+  },
+  {
+    "domain": "jetable.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Jetable"
+  },
+  {
+    "domain": "jnxjn.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "JNXJN"
+  },
+  {
+    "domain": "jourrapide.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "jsrsolutions.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "JSR Solutions"
+  },
+  {
+    "domain": "junk1e.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Junk1e"
+  },
+  {
+    "domain": "kasmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KasMail"
+  },
+  {
+    "domain": "kaspop.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KasPop"
+  },
+  {
+    "domain": "keepmymail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KeepMyMail"
+  },
+  {
+    "domain": "killmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KillMail"
+  },
+  {
+    "domain": "killmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KillMail"
+  },
+  {
+    "domain": "kir.ch.tc",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Kir.ch.tc"
+  },
+  {
+    "domain": "klassmaster.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KlassMaster"
+  },
+  {
+    "domain": "klzlk.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KLZLK"
+  },
+  {
+    "domain": "koszmail.pl",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KoszMail"
+  },
+  {
+    "domain": "kurzepost.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "KurzePost"
+  },
+  {
+    "domain": "lawlita.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Lawlita"
+  },
+  {
+    "domain": "letthemeatspam.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LetThemEatSpam"
+  },
+  {
+    "domain": "lhsdv.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LHSDV"
+  },
+  {
+    "domain": "lifebyfood.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LifeByFood"
+  },
+  {
+    "domain": "link2mail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Link2Mail"
+  },
+  {
+    "domain": "litedrop.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LiteDrop"
+  },
+  {
+    "domain": "lol.ovpn.to",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OVPN"
+  },
+  {
+    "domain": "lolfreak.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LolFreak"
+  },
+  {
+    "domain": "lookugly.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LookUgly"
+  },
+  {
+    "domain": "lopl.co.cc",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LOPL"
+  },
+  {
+    "domain": "lortemail.dk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LorteMail"
+  },
+  {
+    "domain": "lr78.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "LR78"
+  },
+  {
+    "domain": "lroid.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Lroid"
+  },
+  {
+    "domain": "lukop.dk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Lukop"
+  },
+  {
+    "domain": "m21.cc",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "M21"
+  },
+  {
+    "domain": "mail-filter.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail-Filter"
+  },
+  {
+    "domain": "mail-temporaire.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail-Temporaire"
+  },
+  {
+    "domain": "mail.by",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail.by"
+  },
+  {
+    "domain": "mail.mezimages.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mezimages"
+  },
+  {
+    "domain": "mail.zp.ua",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail.zp.ua"
+  },
+  {
+    "domain": "mail1a.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail1a"
+  },
+  {
+    "domain": "mail21.cc",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail21"
+  },
+  {
+    "domain": "mail2rss.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail2RSS"
+  },
+  {
+    "domain": "mail333.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail333"
+  },
+  {
+    "domain": "mail4trash.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mail4Trash"
+  },
+  {
+    "domain": "mailbidon.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailBidon"
+  },
+  {
+    "domain": "mailbiz.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailBiz"
+  },
+  {
+    "domain": "mailblocks.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailBlocks"
+  },
+  {
+    "domain": "mailbucket.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailBucket"
+  },
+  {
+    "domain": "mailcat.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailCat"
+  },
+  {
+    "domain": "mailcatch.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailCatch"
+  },
+  {
+    "domain": "mailde.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailDE"
+  },
+  {
+    "domain": "mailde.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailDE"
+  },
+  {
+    "domain": "maildrop.cc",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Maildrop"
+  },
+  {
+    "domain": "maildx.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailDX"
+  },
+  {
+    "domain": "maileater.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailEater"
+  },
+  {
+    "domain": "mailed.ro",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailed.ro"
+  },
+  {
+    "domain": "mailexpire.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailExpire"
+  },
+  {
+    "domain": "mailfa.tk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailFA"
+  },
+  {
+    "domain": "mailforspam.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailForSpam"
+  },
+  {
+    "domain": "mailfreeonline.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailFreeOnline"
+  },
+  {
+    "domain": "mailguard.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailGuard"
+  },
+  {
+    "domain": "mailimate.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailimate"
+  },
+  {
+    "domain": "mailin8r.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "mailinater.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "mailinator.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "mailinator.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "mailinator.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "mailinator2.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "mailincubator.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailIncubator"
+  },
+  {
+    "domain": "mailismagic.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailIsMagic"
+  },
+  {
+    "domain": "mailme.ir",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailMe"
+  },
+  {
+    "domain": "mailme.lv",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailMe"
+  },
+  {
+    "domain": "mailme24.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailMe24"
+  },
+  {
+    "domain": "mailmetrash.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailMeTrash"
+  },
+  {
+    "domain": "mailmoat.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailMoat"
+  },
+  {
+    "domain": "mailms.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailMS"
+  },
+  {
+    "domain": "mailnator.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailnator"
+  },
+  {
+    "domain": "mailnesia.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailnesia"
+  },
+  {
+    "domain": "mailnull.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "MailNull"
+  },
+  {
+    "domain": "mailorg.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailOrg"
+  },
+  {
+    "domain": "mailpick.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailPick"
+  },
+  {
+    "domain": "mailrock.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailRock"
+  },
+  {
+    "domain": "mailscrap.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailScrap"
+  },
+  {
+    "domain": "mailshell.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailShell"
+  },
+  {
+    "domain": "mailsiphon.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailSiphon"
+  },
+  {
+    "domain": "mailslite.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailSlite"
+  },
+  {
+    "domain": "mailtemp.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailTemp"
+  },
+  {
+    "domain": "mailtemporaire.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailTemporaire"
+  },
+  {
+    "domain": "mailtemporaire.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailTemporaire"
+  },
+  {
+    "domain": "mailtome.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailToMe"
+  },
+  {
+    "domain": "mailtothis.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailToThis"
+  },
+  {
+    "domain": "mailtrash.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailTrash"
+  },
+  {
+    "domain": "mailtv.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailTV"
+  },
+  {
+    "domain": "mailtv.tv",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MailTV"
+  },
+  {
+    "domain": "mailzilla.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailzilla"
+  },
+  {
+    "domain": "makemetheking.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MakeMeTheKing"
+  },
+  {
+    "domain": "manybrain.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ManyBrain"
+  },
+  {
+    "domain": "mbx.cc",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MBX"
+  },
+  {
+    "domain": "mega.zik.dj",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "meinspamschutz.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MeinSpamschutz"
+  },
+  {
+    "domain": "meltmail.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "MeltMail"
+  },
+  {
+    "domain": "messagebeamer.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MessageBeamer"
+  },
+  {
+    "domain": "mezimages.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mezimages"
+  },
+  {
+    "domain": "mintemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MintEmail"
+  },
+  {
+    "domain": "misterpinball.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MisterPinball"
+  },
+  {
+    "domain": "moakt.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Moakt"
+  },
+  {
+    "domain": "moakt.ws",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Moakt"
+  },
+  {
+    "domain": "mohmal.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mohmal"
+  },
+  {
+    "domain": "mohmal.im",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mohmal"
+  },
+  {
+    "domain": "mohmal.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mohmal"
+  },
+  {
+    "domain": "mohmal.tech",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mohmal"
+  },
+  {
+    "domain": "moncourrier.fr.nf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "monemail.fr.nf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "monmail.fr.nf",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "monumentmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MonumentMail"
+  },
+  {
+    "domain": "mt2009.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyTrashMail"
+  },
+  {
+    "domain": "mt2014.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyTrashMail"
+  },
+  {
+    "domain": "mycard.net.ua",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyCard"
+  },
+  {
+    "domain": "mycleaninbox.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyCleanInbox"
+  },
+  {
+    "domain": "mymail-in.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyMail-In"
+  },
+  {
+    "domain": "mymailoasis.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyMailOasis"
+  },
+  {
+    "domain": "mynetstore.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyNetStore"
+  },
+  {
+    "domain": "mypacks.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyPacks"
+  },
+  {
+    "domain": "mypartyclip.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyPartyClip"
+  },
+  {
+    "domain": "myphantomemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyPhantomEmail"
+  },
+  {
+    "domain": "mysamp.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MySamp"
+  },
+  {
+    "domain": "mytemp.email",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyTemp.email"
+  },
+  {
+    "domain": "mytempemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyTempEmail"
+  },
+  {
+    "domain": "mytempmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyTempMail"
+  },
+  {
+    "domain": "mytrashmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "MyTrashMail"
+  },
+  {
+    "domain": "nabuma.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Nabuma"
+  },
+  {
+    "domain": "neomailbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NeoMailbox"
+  },
+  {
+    "domain": "nepwk.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Nepwk"
+  },
+  {
+    "domain": "nervmich.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NervMich"
+  },
+  {
+    "domain": "nervtmich.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NervtMich"
+  },
+  {
+    "domain": "netmails.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NetMails"
+  },
+  {
+    "domain": "netmails.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NetMails"
+  },
+  {
+    "domain": "netzidiot.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NetzIdiot"
+  },
+  {
+    "domain": "neverbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NeverBox"
+  },
+  {
+    "domain": "nice-4u.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Nice-4u"
+  },
+  {
+    "domain": "nincsmail.hu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NincsMail"
+  },
+  {
+    "domain": "nnh.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NNH"
+  },
+  {
+    "domain": "no-spam.ws",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "No-Spam"
+  },
+  {
+    "domain": "noblepioneer.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoblePioneer"
+  },
+  {
+    "domain": "nomail.pw",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoMail"
+  },
+  {
+    "domain": "nomail.xl.cx",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoMail"
+  },
+  {
+    "domain": "nomail2me.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoMail2Me"
+  },
+  {
+    "domain": "nomorespamemails.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoMoreSpamEmails"
+  },
+  {
+    "domain": "nospam.ze.tc",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoSpam"
+  },
+  {
+    "domain": "nospam4.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoSpam4"
+  },
+  {
+    "domain": "nospamfor.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoSpamFor"
+  },
+  {
+    "domain": "nospammail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NoSpamMail"
+  },
+  {
+    "domain": "notmailinator.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "nowhere.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Nowhere"
+  },
+  {
+    "domain": "nowmymail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NowMyMail"
+  },
+  {
+    "domain": "nurfuerspam.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "NurFuerSpam"
+  },
+  {
+    "domain": "nus.edu.sg",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable Alias"
+  },
+  {
+    "domain": "objectmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ObjectMail"
+  },
+  {
+    "domain": "obobbo.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Obobbo"
+  },
+  {
+    "domain": "odnorazovoe.ru",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Odnorazovoe"
+  },
+  {
+    "domain": "oneoffemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OneOffEmail"
+  },
+  {
+    "domain": "onewaymail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OneWayMail"
+  },
+  {
+    "domain": "onlatedotcom.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OnlateDotCom"
+  },
+  {
+    "domain": "online.ms",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Online.ms"
+  },
+  {
+    "domain": "opayq.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Blur / Abine"
+  },
+  {
+    "domain": "ordinaryamerican.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OrdinaryAmerican"
+  },
+  {
+    "domain": "otherinbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OtherInbox"
+  },
+  {
+    "domain": "ovpn.to",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OVPN"
+  },
+  {
+    "domain": "owlpic.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "OwlPic"
+  },
+  {
+    "domain": "pancakemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "PancakeMail"
+  },
+  {
+    "domain": "pimpedupmyspace.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "PimpedUpMySpace"
+  },
+  {
+    "domain": "pjjkp.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "PJJKP"
+  },
+  {
+    "domain": "plexolan.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Plexolan"
+  },
+  {
+    "domain": "poczta.onet.pl",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable Alias"
+  },
+  {
+    "domain": "politikerclub.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Politikerclub"
+  },
+  {
+    "domain": "poofy.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Poofy"
+  },
+  {
+    "domain": "pookmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "PookMail"
+  },
+  {
+    "domain": "privacy.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Privacy.net"
+  },
+  {
+    "domain": "privatdemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "PrivatDEmail"
+  },
+  {
+    "domain": "proxymail.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ProxyMail"
+  },
+  {
+    "domain": "prtnx.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "PRTNX"
+  },
+  {
+    "domain": "putthisinyourspamdatabase.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Disposable"
+  },
+  {
+    "domain": "pwrby.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "PwrBy"
+  },
+  {
+    "domain": "quickinbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "QuickInbox"
+  },
+  {
+    "domain": "rcpt.at",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RCPT.at"
+  },
+  {
+    "domain": "reallymymail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ReallyMyMail"
+  },
+  {
+    "domain": "realtyalerts.ca",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RealtyAlerts"
+  },
+  {
+    "domain": "recode.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Recode"
+  },
+  {
+    "domain": "recursor.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Recursor"
+  },
+  {
+    "domain": "regbypass.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RegBypass"
+  },
+  {
+    "domain": "rejectmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RejectMail"
+  },
+  {
+    "domain": "rhyta.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "rklips.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RKlips"
+  },
+  {
+    "domain": "rmqkr.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RMQKR"
+  },
+  {
+    "domain": "royal.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Royal"
+  },
+  {
+    "domain": "rppkn.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RPPKN"
+  },
+  {
+    "domain": "rtrtr.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RTRTR"
+  },
+  {
+    "domain": "s0ny.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "S0ny"
+  },
+  {
+    "domain": "safe-mail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Safe-Mail"
+  },
+  {
+    "domain": "safersignup.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SaferSignup"
+  },
+  {
+    "domain": "safetymail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SafetyMail"
+  },
+  {
+    "domain": "safetypost.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SafetyPost"
+  },
+  {
+    "domain": "sandelf.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Sandelf"
+  },
+  {
+    "domain": "saynotospams.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SayNoToSpams"
+  },
+  {
+    "domain": "schafmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SchafMail"
+  },
+  {
+    "domain": "schrott-email.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Schrott-Email"
+  },
+  {
+    "domain": "secretemail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SecretEmail"
+  },
+  {
+    "domain": "secure-mail.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Secure-Mail"
+  },
+  {
+    "domain": "senseless-entertainment.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Senseless"
+  },
+  {
+    "domain": "services391.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Services391"
+  },
+  {
+    "domain": "sharklasers.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "shieldemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ShieldEmail"
+  },
+  {
+    "domain": "shiftmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ShiftMail"
+  },
+  {
+    "domain": "shitmail.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ShitMail"
+  },
+  {
+    "domain": "shitmail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ShitMail"
+  },
+  {
+    "domain": "shitware.nl",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Shitware"
+  },
+  {
+    "domain": "shmeriously.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Shmeriously"
+  },
+  {
+    "domain": "shortmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ShortMail"
+  },
+  {
+    "domain": "sibmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SibMail"
+  },
+  {
+    "domain": "sinnlos-mail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Sinnlos-Mail"
+  },
+  {
+    "domain": "slapsfromlastnight.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SlapsFromLastNight"
+  },
+  {
+    "domain": "slaskpost.se",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Slaskpost"
+  },
+  {
+    "domain": "smashmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SmashMail"
+  },
+  {
+    "domain": "smellfear.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SmellFear"
+  },
+  {
+    "domain": "snakemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SnakeMail"
+  },
+  {
+    "domain": "sneakemail.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Sneakemail"
+  },
+  {
+    "domain": "sneakmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SneakMail"
+  },
+  {
+    "domain": "snkmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SNKMail"
+  },
+  {
+    "domain": "sofimail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SofiMail"
+  },
+  {
+    "domain": "sofort-mail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Sofort-Mail"
+  },
+  {
+    "domain": "sogetthis.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SoGetThis"
+  },
+  {
+    "domain": "soodonims.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Soodonims"
+  },
+  {
+    "domain": "spam.la",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Spam.la"
+  },
+  {
+    "domain": "spam.su",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Spam.su"
+  },
+  {
+    "domain": "spam4.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Guerrilla Mail"
+  },
+  {
+    "domain": "spamavert.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamAvert"
+  },
+  {
+    "domain": "spambob.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBob"
+  },
+  {
+    "domain": "spambob.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBob"
+  },
+  {
+    "domain": "spambob.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBob"
+  },
+  {
+    "domain": "spambog.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBog"
+  },
+  {
+    "domain": "spambog.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBog"
+  },
+  {
+    "domain": "spambog.ru",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBog"
+  },
+  {
+    "domain": "spambox.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBox"
+  },
+  {
+    "domain": "spambox.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamBox"
+  },
+  {
+    "domain": "spamcannon.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCannon"
+  },
+  {
+    "domain": "spamcannon.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCannon"
+  },
+  {
+    "domain": "spamcero.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCero"
+  },
+  {
+    "domain": "spamcon.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCon"
+  },
+  {
+    "domain": "spamcorptastic.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCorptastic"
+  },
+  {
+    "domain": "spamcowboy.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCowboy"
+  },
+  {
+    "domain": "spamcowboy.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCowboy"
+  },
+  {
+    "domain": "spamcowboy.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamCowboy"
+  },
+  {
+    "domain": "spamday.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamDay"
+  },
+  {
+    "domain": "spamex.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Spamex"
+  },
+  {
+    "domain": "spamfree.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamFree"
+  },
+  {
+    "domain": "spamfree24.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamFree24"
+  },
+  {
+    "domain": "spamfree24.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamFree24"
+  },
+  {
+    "domain": "spamfree24.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamFree24"
+  },
+  {
+    "domain": "spamfree24.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamFree24"
+  },
+  {
+    "domain": "spamfree24.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamFree24"
+  },
+  {
+    "domain": "spamfree24.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamFree24"
+  },
+  {
+    "domain": "spamgoes.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamGoes"
+  },
+  {
+    "domain": "spamgourmet.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Spamgourmet"
+  },
+  {
+    "domain": "spamgourmet.net",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Spamgourmet"
+  },
+  {
+    "domain": "spamgourmet.org",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "Spamgourmet"
+  },
+  {
+    "domain": "spamherelots.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamHereLots"
+  },
+  {
+    "domain": "spamhereplease.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamHerePlease"
+  },
+  {
+    "domain": "spamhole.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamHole"
+  },
+  {
+    "domain": "spamify.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Spamify"
+  },
+  {
+    "domain": "spaminator.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Spaminator"
+  },
+  {
+    "domain": "spamkill.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamKill"
+  },
+  {
+    "domain": "spaml.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Spaml"
+  },
+  {
+    "domain": "spaml.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Spaml"
+  },
+  {
+    "domain": "spammotel.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "SpamMotel"
+  },
+  {
+    "domain": "spamobox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamOBox"
+  },
+  {
+    "domain": "spamoff.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamOff"
+  },
+  {
+    "domain": "spamslicer.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamSlicer"
+  },
+  {
+    "domain": "spamspot.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamSpot"
+  },
+  {
+    "domain": "spamthis.co.uk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamThis"
+  },
+  {
+    "domain": "spamthisplease.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamThisPlease"
+  },
+  {
+    "domain": "spamtrail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamTrail"
+  },
+  {
+    "domain": "spamtroll.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpamTroll"
+  },
+  {
+    "domain": "speed.1s.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Speed.1s.fr"
+  },
+  {
+    "domain": "spoofmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SpoofMail"
+  },
+  {
+    "domain": "stuffmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "StuffMail"
+  },
+  {
+    "domain": "super-auswahl.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Super-Auswahl"
+  },
+  {
+    "domain": "supergreatmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SuperGreatMail"
+  },
+  {
+    "domain": "supermailer.jp",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SuperMailer"
+  },
+  {
+    "domain": "superrito.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "superstachel.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SuperStachel"
+  },
+  {
+    "domain": "suremail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "SureMail"
+  },
+  {
+    "domain": "talkinator.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "teewars.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Teewars"
+  },
+  {
+    "domain": "teleworm.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "teleworm.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Fake Mail Generator"
+  },
+  {
+    "domain": "temp-mail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Temp-Mail"
+  },
+  {
+    "domain": "temp-mail.io",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Temp-Mail.io"
+  },
+  {
+    "domain": "temp-mail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Temp-Mail"
+  },
+  {
+    "domain": "temp-mail.ru",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Temp-Mail"
+  },
+  {
+    "domain": "tempail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Tempail"
+  },
+  {
+    "domain": "tempalias.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "TempAlias"
+  },
+  {
+    "domain": "tempe-mail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Tempe-Mail"
+  },
+  {
+    "domain": "tempemail.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempEmail"
+  },
+  {
+    "domain": "tempemail.co.za",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempEmail"
+  },
+  {
+    "domain": "tempemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempEmail"
+  },
+  {
+    "domain": "tempemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempEmail"
+  },
+  {
+    "domain": "tempinbox.co.uk",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempInbox"
+  },
+  {
+    "domain": "tempinbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempInbox"
+  },
+  {
+    "domain": "tempmail.co",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail"
+  },
+  {
+    "domain": "tempmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail"
+  },
+  {
+    "domain": "tempmail.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail"
+  },
+  {
+    "domain": "tempmail.it",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail"
+  },
+  {
+    "domain": "tempmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail"
+  },
+  {
+    "domain": "tempmail.plus",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail Plus"
+  },
+  {
+    "domain": "tempmail.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail"
+  },
+  {
+    "domain": "tempmail2.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMail2"
+  },
+  {
+    "domain": "tempmaildemo.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMailDemo"
+  },
+  {
+    "domain": "tempmailer.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMailer"
+  },
+  {
+    "domain": "tempmailer.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempMailer"
+  },
+  {
+    "domain": "tempomail.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempoMail"
+  },
+  {
+    "domain": "temporarily.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Temporarily"
+  },
+  {
+    "domain": "temporarioemail.com.br",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TemporarioEmail"
+  },
+  {
+    "domain": "temporaryemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TemporaryEmail"
+  },
+  {
+    "domain": "temporaryemail.us",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TemporaryEmail"
+  },
+  {
+    "domain": "temporaryforwarding.com",
+    "list_type": "blocklist",
+    "category": "forwarding-alias",
+    "provider": "TemporaryForwarding"
+  },
+  {
+    "domain": "temporaryinbox.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TemporaryInbox"
+  },
+  {
+    "domain": "temporarymailaddress.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TemporaryMailAddress"
+  },
+  {
+    "domain": "tempthe.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TempThe"
+  },
+  {
+    "domain": "test.com",
+    "list_type": "blocklist",
+    "category": "reserved-test",
+    "provider": "Test Domain"
+  },
+  {
+    "domain": "thankyou2010.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ThankYou2010"
+  },
+  {
+    "domain": "thc.st",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "THC.st"
+  },
+  {
+    "domain": "thelimestones.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TheLimestones"
+  },
+  {
+    "domain": "thisisnotmyrealemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ThisIsNotMyRealEmail"
+  },
+  {
+    "domain": "thismail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ThisMail"
+  },
+  {
+    "domain": "throwam.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Throwam"
+  },
+  {
+    "domain": "throwawayemailaddress.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ThrowawayEmailAddress"
+  },
+  {
+    "domain": "throwawaymail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ThrowawayMail"
+  },
+  {
+    "domain": "tilien.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Tilien"
+  },
+  {
+    "domain": "tittbit.in",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TittBit"
+  },
+  {
+    "domain": "tmailinator.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Mailinator"
+  },
+  {
+    "domain": "toiea.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Toiea"
+  },
+  {
+    "domain": "tradermail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TraderMail"
+  },
+  {
+    "domain": "trash-amil.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Trash-Amil"
+  },
+  {
+    "domain": "trash-mail.at",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Trash-Mail"
+  },
+  {
+    "domain": "trash-mail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Trash-Mail"
+  },
+  {
+    "domain": "trash-mail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Trash-Mail"
+  },
+  {
+    "domain": "trash2009.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Trash2009"
+  },
+  {
+    "domain": "trashdevil.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashDevil"
+  },
+  {
+    "domain": "trashdevil.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashDevil"
+  },
+  {
+    "domain": "trashemail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashEmail"
+  },
+  {
+    "domain": "trashmail.at",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMail"
+  },
+  {
+    "domain": "trashmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMail"
+  },
+  {
+    "domain": "trashmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMail"
+  },
+  {
+    "domain": "trashmail.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMail"
+  },
+  {
+    "domain": "trashmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMail"
+  },
+  {
+    "domain": "trashmail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMail"
+  },
+  {
+    "domain": "trashmail.ws",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMail"
+  },
+  {
+    "domain": "trashmailer.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashMailer"
+  },
+  {
+    "domain": "trashymail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashyMail"
+  },
+  {
+    "domain": "trashymail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrashyMail"
+  },
+  {
+    "domain": "trbvm.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TRBVM"
+  },
+  {
+    "domain": "trickmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrickMail"
+  },
+  {
+    "domain": "trillianpro.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TrillianPro"
+  },
+  {
+    "domain": "tryalert.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TryAlert"
+  },
+  {
+    "domain": "turual.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Turual"
+  },
+  {
+    "domain": "twinmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TwinMail"
+  },
+  {
+    "domain": "tyldd.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "TYLDD"
+  },
+  {
+    "domain": "uggsrock.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "UggsRock"
+  },
+  {
+    "domain": "umail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "UMail"
+  },
+  {
+    "domain": "uroid.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Uroid"
+  },
+  {
+    "domain": "us.af",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Afraid.org Subdomain"
+  },
+  {
+    "domain": "venompen.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "VenomPen"
+  },
+  {
+    "domain": "veryrealemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "VeryRealEmail"
+  },
+  {
+    "domain": "viditag.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Viditag"
+  },
+  {
+    "domain": "viewcastmedia.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ViewCastMedia"
+  },
+  {
+    "domain": "viewcastmedia.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ViewCastMedia"
+  },
+  {
+    "domain": "viewcastmedia.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ViewCastMedia"
+  },
+  {
+    "domain": "vomoto.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Vomoto"
+  },
+  {
+    "domain": "vpn.st",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "VPN.st"
+  },
+  {
+    "domain": "vsimcard.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "VSimCard"
+  },
+  {
+    "domain": "vubby.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Vubby"
+  },
+  {
+    "domain": "wasteland.rfc822.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "RFC822"
+  },
+  {
+    "domain": "webemail.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WebEmail"
+  },
+  {
+    "domain": "weg-werf-email.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Weg-Werf-Email"
+  },
+  {
+    "domain": "wegwerf-emails.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Wegwerf-Emails"
+  },
+  {
+    "domain": "wegwerfadresse.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WegwerfAdresse"
+  },
+  {
+    "domain": "wegwerfemail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WegwerfEmail"
+  },
+  {
+    "domain": "wegwerfemail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WegwerfEmail"
+  },
+  {
+    "domain": "wegwerfmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WegwerfMail"
+  },
+  {
+    "domain": "wegwerfmail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WegwerfMail"
+  },
+  {
+    "domain": "wegwerfmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WegwerfMail"
+  },
+  {
+    "domain": "wegwerfmail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WegwerfMail"
+  },
+  {
+    "domain": "wetrainbayarea.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WeTrainBayArea"
+  },
+  {
+    "domain": "wetrainbayarea.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WeTrainBayArea"
+  },
+  {
+    "domain": "wh4f.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WH4F"
+  },
+  {
+    "domain": "whyspam.me",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WhySpam"
+  },
+  {
+    "domain": "willhackforfood.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WillHackForFood"
+  },
+  {
+    "domain": "willselfdestruct.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WillSelfDestruct"
+  },
+  {
+    "domain": "winemaven.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WineMaven"
+  },
+  {
+    "domain": "wronghead.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WrongHead"
+  },
+  {
+    "domain": "wuzup.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Wuzup"
+  },
+  {
+    "domain": "wuzupmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WuzupMail"
+  },
+  {
+    "domain": "wwwnew.eu",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "WWWNew"
+  },
+  {
+    "domain": "x.ip6.li",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "IP6"
+  },
+  {
+    "domain": "xagloo.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Xagloo"
+  },
+  {
+    "domain": "xemaps.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Xemaps"
+  },
+  {
+    "domain": "xents.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Xents"
+  },
+  {
+    "domain": "xmaily.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Xmaily"
+  },
+  {
+    "domain": "xoxy.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Xoxy"
+  },
+  {
+    "domain": "yapped.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Yapped"
+  },
+  {
+    "domain": "yep.it",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Yep.it"
+  },
+  {
+    "domain": "yogamaven.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YogaMaven"
+  },
+  {
+    "domain": "yopmail.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "yopmail.fr",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "yopmail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "yourdomain.com",
+    "list_type": "blocklist",
+    "category": "placeholder",
+    "provider": "Placeholder Domain"
+  },
+  {
+    "domain": "ypmail.webarnak.fr.eu.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "YOPmail"
+  },
+  {
+    "domain": "yuurok.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Yuurok"
+  },
+  {
+    "domain": "z1p.biz",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Z1P"
+  },
+  {
+    "domain": "za.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ZA.com"
+  },
+  {
+    "domain": "zehnminuten.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ZehnMinuten"
+  },
+  {
+    "domain": "zehnminutenmail.de",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ZehnMinutenMail"
+  },
+  {
+    "domain": "zippymail.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ZippyMail"
+  },
+  {
+    "domain": "zoaxe.com",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "Zoaxe"
+  },
+  {
+    "domain": "zoemail.net",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ZoeMail"
+  },
+  {
+    "domain": "zoemail.org",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ZoeMail"
+  },
+  {
+    "domain": "zomg.info",
+    "list_type": "blocklist",
+    "category": "temporary-inbox",
+    "provider": "ZOMG"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "blocklist_count": 731,
+  "allowlist_count": 136,
+  "total_domain_count": 867,
+  "field_count": 4,
+  "blocklist_category_counts": {
+    "forwarding-alias": 21,
+    "placeholder": 1,
+    "reserved-test": 4,
+    "temporary-inbox": 704,
+    "typo-trap": 1
+  },
+  "allowlist_category_counts": {
+    "isp-mail": 24,
+    "privacy-mail": 20,
+    "privacy-relay": 16,
+    "webmail": 76
+  },
+  "generated_utc": "2026-12-05T18:31:44Z"
+}

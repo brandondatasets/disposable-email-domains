@@ -1,0 +1,818 @@
+[
+  {
+    "domain": "126.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "NetEase 126 Mail"
+  },
+  {
+    "domain": "163.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "NetEase 163 Mail"
+  },
+  {
+    "domain": "abv.bg",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "ABV Mail"
+  },
+  {
+    "domain": "addy.io",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "addy.io (AnonAddy)"
+  },
+  {
+    "domain": "aim.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "AIM Mail"
+  },
+  {
+    "domain": "aleeas.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "SimpleLogin"
+  },
+  {
+    "domain": "anonaddy.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "addy.io (AnonAddy)"
+  },
+  {
+    "domain": "anonaddy.me",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "addy.io (AnonAddy)"
+  },
+  {
+    "domain": "aol.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "AOL Mail"
+  },
+  {
+    "domain": "att.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "AT&T Mail"
+  },
+  {
+    "domain": "bell.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Bell Sympatico"
+  },
+  {
+    "domain": "bigpond.com",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Telstra BigPond"
+  },
+  {
+    "domain": "bk.ru",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "VK Mail.ru"
+  },
+  {
+    "domain": "bol.com.br",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "BOL Mail"
+  },
+  {
+    "domain": "btinternet.com",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "BT Internet"
+  },
+  {
+    "domain": "charter.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Spectrum Charter"
+  },
+  {
+    "domain": "comcast.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Comcast Xfinity"
+  },
+  {
+    "domain": "cox.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Cox Mail"
+  },
+  {
+    "domain": "daum.net",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Kakao Daum Mail"
+  },
+  {
+    "domain": "disroot.org",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Disroot"
+  },
+  {
+    "domain": "duck.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "DuckDuckGo Email Protection"
+  },
+  {
+    "domain": "earthlink.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "EarthLink"
+  },
+  {
+    "domain": "email.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Mail.com"
+  },
+  {
+    "domain": "fastmail.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Fastmail Masked Email"
+  },
+  {
+    "domain": "fastmail.fm",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Fastmail"
+  },
+  {
+    "domain": "foxmail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Tencent Foxmail"
+  },
+  {
+    "domain": "free.fr",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Free.fr Mail"
+  },
+  {
+    "domain": "freenet.de",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Freenet Mail"
+  },
+  {
+    "domain": "gmail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Google Gmail"
+  },
+  {
+    "domain": "gmx.at",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "GMX Mail"
+  },
+  {
+    "domain": "gmx.ch",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "GMX Mail"
+  },
+  {
+    "domain": "gmx.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "GMX Mail"
+  },
+  {
+    "domain": "gmx.de",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "GMX Mail"
+  },
+  {
+    "domain": "gmx.net",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "GMX Mail"
+  },
+  {
+    "domain": "googlemail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Google Gmail"
+  },
+  {
+    "domain": "hanmail.net",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Kakao Hanmail"
+  },
+  {
+    "domain": "hey.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "HEY"
+  },
+  {
+    "domain": "hotmail.ca",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Hotmail Canada"
+  },
+  {
+    "domain": "hotmail.co.uk",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Hotmail UK"
+  },
+  {
+    "domain": "hotmail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Hotmail"
+  },
+  {
+    "domain": "hotmail.de",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Hotmail Germany"
+  },
+  {
+    "domain": "hotmail.es",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Hotmail Spain"
+  },
+  {
+    "domain": "hotmail.fr",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Hotmail France"
+  },
+  {
+    "domain": "hotmail.it",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Hotmail Italy"
+  },
+  {
+    "domain": "hushmail.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Hushmail"
+  },
+  {
+    "domain": "icloud.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Apple iCloud Mail"
+  },
+  {
+    "domain": "ig.com.br",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "iG Mail"
+  },
+  {
+    "domain": "inbox.ru",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "VK Mail.ru"
+  },
+  {
+    "domain": "interia.pl",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Interia Mail"
+  },
+  {
+    "domain": "kakao.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Kakao Mail"
+  },
+  {
+    "domain": "laposte.net",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "La Poste Mail"
+  },
+  {
+    "domain": "libero.it",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Libero Mail"
+  },
+  {
+    "domain": "list.ru",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "VK Mail.ru"
+  },
+  {
+    "domain": "live.ca",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Live Canada"
+  },
+  {
+    "domain": "live.co.uk",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Live UK"
+  },
+  {
+    "domain": "live.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Live"
+  },
+  {
+    "domain": "mac.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Apple .Mac"
+  },
+  {
+    "domain": "mail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Mail.com"
+  },
+  {
+    "domain": "mail.ru",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "VK Mail.ru"
+  },
+  {
+    "domain": "mailbox.org",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Mailbox.org"
+  },
+  {
+    "domain": "me.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Apple MobileMe"
+  },
+  {
+    "domain": "mozmail.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "Firefox Relay"
+  },
+  {
+    "domain": "msn.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft MSN"
+  },
+  {
+    "domain": "naver.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Naver Mail"
+  },
+  {
+    "domain": "o2.pl",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "O2.pl Mail"
+  },
+  {
+    "domain": "optonline.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Optimum Online"
+  },
+  {
+    "domain": "optusnet.com.au",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "OptusNet"
+  },
+  {
+    "domain": "orange.fr",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Orange Mail"
+  },
+  {
+    "domain": "outlook.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Microsoft Outlook"
+  },
+  {
+    "domain": "passfwd.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "Proton Pass"
+  },
+  {
+    "domain": "passinbox.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "Proton Pass"
+  },
+  {
+    "domain": "passmail.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "Proton Pass"
+  },
+  {
+    "domain": "passmail.net",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "Proton Pass"
+  },
+  {
+    "domain": "pm.me",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Proton Mail"
+  },
+  {
+    "domain": "posteo.de",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Posteo"
+  },
+  {
+    "domain": "posteo.net",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Posteo"
+  },
+  {
+    "domain": "privaterelay.appleid.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "Apple Hide My Email"
+  },
+  {
+    "domain": "proton.me",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Proton Mail"
+  },
+  {
+    "domain": "protonmail.ch",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Proton Mail"
+  },
+  {
+    "domain": "protonmail.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Proton Mail"
+  },
+  {
+    "domain": "qq.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Tencent QQ Mail"
+  },
+  {
+    "domain": "rambler.ru",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Rambler Mail"
+  },
+  {
+    "domain": "rediffmail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Rediffmail"
+  },
+  {
+    "domain": "riseup.net",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Riseup"
+  },
+  {
+    "domain": "rocketmail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Rocketmail"
+  },
+  {
+    "domain": "rogers.com",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Rogers Mail"
+  },
+  {
+    "domain": "runbox.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Runbox"
+  },
+  {
+    "domain": "sbcglobal.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "AT&T SBCGlobal"
+  },
+  {
+    "domain": "seznam.cz",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Seznam Email.cz"
+  },
+  {
+    "domain": "sfr.fr",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "SFR Mail"
+  },
+  {
+    "domain": "shaw.ca",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Shaw Mail"
+  },
+  {
+    "domain": "simplelogin.co",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "SimpleLogin"
+  },
+  {
+    "domain": "simplelogin.com",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "SimpleLogin"
+  },
+  {
+    "domain": "simplelogin.fr",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "SimpleLogin"
+  },
+  {
+    "domain": "simplelogin.io",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "SimpleLogin"
+  },
+  {
+    "domain": "sina.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Sina Mail"
+  },
+  {
+    "domain": "sky.com",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Sky Mail"
+  },
+  {
+    "domain": "slmail.me",
+    "list_type": "allowlist",
+    "category": "privacy-relay",
+    "provider": "SimpleLogin"
+  },
+  {
+    "domain": "sohu.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Sohu Mail"
+  },
+  {
+    "domain": "startmail.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "StartMail"
+  },
+  {
+    "domain": "sympatico.ca",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Bell Sympatico"
+  },
+  {
+    "domain": "t-online.de",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Deutsche Telekom T-Online"
+  },
+  {
+    "domain": "telus.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "TELUS Mail"
+  },
+  {
+    "domain": "terra.com.br",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Terra Mail"
+  },
+  {
+    "domain": "tiscali.it",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Tiscali Mail"
+  },
+  {
+    "domain": "tuta.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Tuta Mail"
+  },
+  {
+    "domain": "tuta.io",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Tuta Mail"
+  },
+  {
+    "domain": "tutamail.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Tuta Mail"
+  },
+  {
+    "domain": "tutanota.com",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Tuta Mail"
+  },
+  {
+    "domain": "tutanota.de",
+    "list_type": "allowlist",
+    "category": "privacy-mail",
+    "provider": "Tuta Mail"
+  },
+  {
+    "domain": "ukr.net",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "UKR.NET Mail"
+  },
+  {
+    "domain": "uol.com.br",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "UOL Mail"
+  },
+  {
+    "domain": "usa.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Mail.com"
+  },
+  {
+    "domain": "verizon.net",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Verizon"
+  },
+  {
+    "domain": "virgilio.it",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Virgilio Mail"
+  },
+  {
+    "domain": "virginmedia.com",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Virgin Media"
+  },
+  {
+    "domain": "wanadoo.fr",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Orange Wanadoo"
+  },
+  {
+    "domain": "web.de",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "WEB.DE"
+  },
+  {
+    "domain": "wp.pl",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Wirtualna Polska"
+  },
+  {
+    "domain": "xtra.co.nz",
+    "list_type": "allowlist",
+    "category": "isp-mail",
+    "provider": "Spark Xtra"
+  },
+  {
+    "domain": "ya.ru",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yandex Mail"
+  },
+  {
+    "domain": "yahoo.ca",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail Canada"
+  },
+  {
+    "domain": "yahoo.co.in",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail India"
+  },
+  {
+    "domain": "yahoo.co.jp",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail Japan"
+  },
+  {
+    "domain": "yahoo.co.uk",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail UK"
+  },
+  {
+    "domain": "yahoo.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail"
+  },
+  {
+    "domain": "yahoo.de",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail Germany"
+  },
+  {
+    "domain": "yahoo.es",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail Spain"
+  },
+  {
+    "domain": "yahoo.fr",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail France"
+  },
+  {
+    "domain": "yahoo.it",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo Mail Italy"
+  },
+  {
+    "domain": "yandex.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yandex Mail"
+  },
+  {
+    "domain": "yandex.ru",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yandex Mail"
+  },
+  {
+    "domain": "yeah.net",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "NetEase Yeah.net"
+  },
+  {
+    "domain": "ymail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Yahoo YMail"
+  },
+  {
+    "domain": "zoho.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Zoho Mail"
+  },
+  {
+    "domain": "zohomail.com",
+    "list_type": "allowlist",
+    "category": "webmail",
+    "provider": "Zoho Mail"
+  }
+]

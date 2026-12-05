@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Disposable Email Domains & Free Email Providers Dataset
+message: If you use this dataset, please cite it using the metadata from this file.
+type: dataset
+authors:
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: https://github.com/brandondatasets/disposable-email-domains
+url: https://github.com/brandondatasets/disposable-email-domains
+license: MIT
+version: 1.0.0
+date-released: 2026-12-05
+keywords:
+  - disposable-email
+  - free-email-providers
+  - email-validation
+  - blocklist
+  - allowlist
+  - open-data

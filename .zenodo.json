@@ -1,0 +1,31 @@
+{
+  "title": "Disposable Email Domains & Free Email Providers Dataset",
+  "upload_type": "dataset",
+  "description": "Cleaned, normalized plain-text, CSV, and JSON blocklists of disposable/temporary email domains alongside an allowlist of legitimate free webmail, ISP, and privacy-relay providers for signup validation and false-positive prevention.",
+  "creators": [
+    {
+      "name": "Himpfen, Brandon",
+      "affiliation": "Brandon Himpfen Media"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "disposable-email",
+    "temp-mail",
+    "free-email-providers",
+    "email-validation",
+    "blocklist",
+    "allowlist",
+    "open-data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/brandondatasets/disposable-email-domains",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}

@@ -1,0 +1,137 @@
+domain|list_type|category|provider
+126.com|allowlist|webmail|NetEase 126 Mail
+163.com|allowlist|webmail|NetEase 163 Mail
+abv.bg|allowlist|webmail|ABV Mail
+addy.io|allowlist|privacy-relay|addy.io (AnonAddy)
+aim.com|allowlist|webmail|AIM Mail
+aleeas.com|allowlist|privacy-relay|SimpleLogin
+anonaddy.com|allowlist|privacy-relay|addy.io (AnonAddy)
+anonaddy.me|allowlist|privacy-relay|addy.io (AnonAddy)
+aol.com|allowlist|webmail|AOL Mail
+att.net|allowlist|isp-mail|AT&T Mail
+bell.net|allowlist|isp-mail|Bell Sympatico
+bigpond.com|allowlist|isp-mail|Telstra BigPond
+bk.ru|allowlist|webmail|VK Mail.ru
+bol.com.br|allowlist|webmail|BOL Mail
+btinternet.com|allowlist|isp-mail|BT Internet
+charter.net|allowlist|isp-mail|Spectrum Charter
+comcast.net|allowlist|isp-mail|Comcast Xfinity
+cox.net|allowlist|isp-mail|Cox Mail
+daum.net|allowlist|webmail|Kakao Daum Mail
+disroot.org|allowlist|privacy-mail|Disroot
+duck.com|allowlist|privacy-relay|DuckDuckGo Email Protection
+earthlink.net|allowlist|isp-mail|EarthLink
+email.com|allowlist|webmail|Mail.com
+fastmail.com|allowlist|privacy-mail|Fastmail Masked Email
+fastmail.fm|allowlist|privacy-mail|Fastmail
+foxmail.com|allowlist|webmail|Tencent Foxmail
+free.fr|allowlist|isp-mail|Free.fr Mail
+freenet.de|allowlist|webmail|Freenet Mail
+gmail.com|allowlist|webmail|Google Gmail
+gmx.at|allowlist|webmail|GMX Mail
+gmx.ch|allowlist|webmail|GMX Mail
+gmx.com|allowlist|webmail|GMX Mail
+gmx.de|allowlist|webmail|GMX Mail
+gmx.net|allowlist|webmail|GMX Mail
+googlemail.com|allowlist|webmail|Google Gmail
+hanmail.net|allowlist|webmail|Kakao Hanmail
+hey.com|allowlist|privacy-mail|HEY
+hotmail.ca|allowlist|webmail|Microsoft Hotmail Canada
+hotmail.co.uk|allowlist|webmail|Microsoft Hotmail UK
+hotmail.com|allowlist|webmail|Microsoft Hotmail
+hotmail.de|allowlist|webmail|Microsoft Hotmail Germany
+hotmail.es|allowlist|webmail|Microsoft Hotmail Spain
+hotmail.fr|allowlist|webmail|Microsoft Hotmail France
+hotmail.it|allowlist|webmail|Microsoft Hotmail Italy
+hushmail.com|allowlist|privacy-mail|Hushmail
+icloud.com|allowlist|webmail|Apple iCloud Mail
+ig.com.br|allowlist|webmail|iG Mail
+inbox.ru|allowlist|webmail|VK Mail.ru
+interia.pl|allowlist|webmail|Interia Mail
+kakao.com|allowlist|webmail|Kakao Mail
+laposte.net|allowlist|webmail|La Poste Mail
+libero.it|allowlist|webmail|Libero Mail
+list.ru|allowlist|webmail|VK Mail.ru
+live.ca|allowlist|webmail|Microsoft Live Canada
+live.co.uk|allowlist|webmail|Microsoft Live UK
+live.com|allowlist|webmail|Microsoft Live
+mac.com|allowlist|webmail|Apple .Mac
+mail.com|allowlist|webmail|Mail.com
+mail.ru|allowlist|webmail|VK Mail.ru
+mailbox.org|allowlist|privacy-mail|Mailbox.org
+me.com|allowlist|webmail|Apple MobileMe
+mozmail.com|allowlist|privacy-relay|Firefox Relay
+msn.com|allowlist|webmail|Microsoft MSN
+naver.com|allowlist|webmail|Naver Mail
+o2.pl|allowlist|webmail|O2.pl Mail
+optonline.net|allowlist|isp-mail|Optimum Online
+optusnet.com.au|allowlist|isp-mail|OptusNet
+orange.fr|allowlist|isp-mail|Orange Mail
+outlook.com|allowlist|webmail|Microsoft Outlook
+passfwd.com|allowlist|privacy-relay|Proton Pass
+passinbox.com|allowlist|privacy-relay|Proton Pass
+passmail.com|allowlist|privacy-relay|Proton Pass
+passmail.net|allowlist|privacy-relay|Proton Pass
+pm.me|allowlist|privacy-mail|Proton Mail
+posteo.de|allowlist|privacy-mail|Posteo
+posteo.net|allowlist|privacy-mail|Posteo
+privaterelay.appleid.com|allowlist|privacy-relay|Apple Hide My Email
+proton.me|allowlist|privacy-mail|Proton Mail
+protonmail.ch|allowlist|privacy-mail|Proton Mail
+protonmail.com|allowlist|privacy-mail|Proton Mail
+qq.com|allowlist|webmail|Tencent QQ Mail
+rambler.ru|allowlist|webmail|Rambler Mail
+rediffmail.com|allowlist|webmail|Rediffmail
+riseup.net|allowlist|privacy-mail|Riseup
+rocketmail.com|allowlist|webmail|Yahoo Rocketmail
+rogers.com|allowlist|isp-mail|Rogers Mail
+runbox.com|allowlist|privacy-mail|Runbox
+sbcglobal.net|allowlist|isp-mail|AT&T SBCGlobal
+seznam.cz|allowlist|webmail|Seznam Email.cz
+sfr.fr|allowlist|isp-mail|SFR Mail
+shaw.ca|allowlist|isp-mail|Shaw Mail
+simplelogin.co|allowlist|privacy-relay|SimpleLogin
+simplelogin.com|allowlist|privacy-relay|SimpleLogin
+simplelogin.fr|allowlist|privacy-relay|SimpleLogin
+simplelogin.io|allowlist|privacy-relay|SimpleLogin
+sina.com|allowlist|webmail|Sina Mail
+sky.com|allowlist|isp-mail|Sky Mail
+slmail.me|allowlist|privacy-relay|SimpleLogin
+sohu.com|allowlist|webmail|Sohu Mail
+startmail.com|allowlist|privacy-mail|StartMail
+sympatico.ca|allowlist|isp-mail|Bell Sympatico
+t-online.de|allowlist|isp-mail|Deutsche Telekom T-Online
+telus.net|allowlist|isp-mail|TELUS Mail
+terra.com.br|allowlist|webmail|Terra Mail
+tiscali.it|allowlist|webmail|Tiscali Mail
+tuta.com|allowlist|privacy-mail|Tuta Mail
+tuta.io|allowlist|privacy-mail|Tuta Mail
+tutamail.com|allowlist|privacy-mail|Tuta Mail
+tutanota.com|allowlist|privacy-mail|Tuta Mail
+tutanota.de|allowlist|privacy-mail|Tuta Mail
+ukr.net|allowlist|webmail|UKR.NET Mail
+uol.com.br|allowlist|webmail|UOL Mail
+usa.com|allowlist|webmail|Mail.com
+verizon.net|allowlist|isp-mail|Verizon
+virgilio.it|allowlist|webmail|Virgilio Mail
+virginmedia.com|allowlist|isp-mail|Virgin Media
+wanadoo.fr|allowlist|isp-mail|Orange Wanadoo
+web.de|allowlist|webmail|WEB.DE
+wp.pl|allowlist|webmail|Wirtualna Polska
+xtra.co.nz|allowlist|isp-mail|Spark Xtra
+ya.ru|allowlist|webmail|Yandex Mail
+yahoo.ca|allowlist|webmail|Yahoo Mail Canada
+yahoo.co.in|allowlist|webmail|Yahoo Mail India
+yahoo.co.jp|allowlist|webmail|Yahoo Mail Japan
+yahoo.co.uk|allowlist|webmail|Yahoo Mail UK
+yahoo.com|allowlist|webmail|Yahoo Mail
+yahoo.de|allowlist|webmail|Yahoo Mail Germany
+yahoo.es|allowlist|webmail|Yahoo Mail Spain
+yahoo.fr|allowlist|webmail|Yahoo Mail France
+yahoo.it|allowlist|webmail|Yahoo Mail Italy
+yandex.com|allowlist|webmail|Yandex Mail
+yandex.ru|allowlist|webmail|Yandex Mail
+yeah.net|allowlist|webmail|NetEase Yeah.net
+ymail.com|allowlist|webmail|Yahoo YMail
+zoho.com|allowlist|webmail|Zoho Mail
+zohomail.com|allowlist|webmail|Zoho Mail
